@@ -9,9 +9,9 @@ Consultant indépendant en informatique et efficacité opérationnelle en France
 | Direction | Projets | Maturité |
 |---|---|---|
 | Coopérer et agir | [Hors-Circuit](https://github.com/sgab31/hors-circuit-showcase) | Bêta privée fonctionnelle ; échanges entre réseaux envisagés |
-| Explorer et imaginer | [Metaxy](projects/metaxy.md) | Mise en production documentée en décembre 2026 |
+| Explorer et imaginer | [Metaxy](projects/metaxy.md) · [Aperçu public](https://metaxy.groups.id/) | Mise en production documentée en décembre 2026 |
 | Comprendre et apprendre | [SGA Knowledge & Learning](projects/knowledge-learning.md) | Projets à différents stades |
-| Choisir et maîtriser | [ObsiComp](https://github.com/sgab31/obsicomp-showcase), [NumeriqueAutonome](projects/numerique-autonome.md), [Souveraineté numérique](https://github.com/sgab31/digital-sovereignty) | Prototypes et recherche |
+| Choisir et maîtriser | [ObsiComp](https://github.com/sgab31/obsicomp-showcase), [NumeriqueAutonome](projects/numerique-autonome.md), [Souveraineté numérique](https://github.com/sgab31/digital-sovereignty), [Carnets](projects/carnets.md) · [Aperçu du site](https://carnets.stephan-gabrielli.fr/) | Prototypes et recherche |
 | Connecter sans centraliser | [Interopérabilité ouverte](https://github.com/sgab31/open-interoperability) | Axe de recherche |
 
 ## Principes communs
