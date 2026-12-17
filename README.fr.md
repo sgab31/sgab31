@@ -19,3 +19,8 @@ Consultant indépendant en informatique et efficacité opérationnelle en France
 Confidentialité, accessibilité, portabilité, transparence des preuves, contrôle humain et composants remplaçables. La vision à long terme est celle d'outils indépendants, et non d'une plateforme centralisée unique. Leur interconnexion constitue une perspective, pas une fonctionnalité livrée.
 
 Le développement fait appel à l'assistance par IA. Les vitrines publiques documentent des projets privés ; elles ne constituent ni des distributions exécutables ni des certifications indépendantes sauf mention explicite.
+
+## Documentation et recherche
+
+- [Organisation GitHub](docs/ORGANISATION-GITHUB.md)
+- [Notes de recherche et de conception](docs/RECHERCHE.md)
