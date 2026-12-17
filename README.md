@@ -1,19 +1,22 @@
 # Stéphan Gabrielli (Esteff)
 
-Independent IT and operational efficiency consultant based in France. My background spans approximately fifteen years in IT and project management, followed by professional photography and human-centered support. I am now bringing these experiences together in digital autonomy, practical tools and cooperation.
+[Français](README.fr.md) · [Professional website](https://stephan-gabrielli.fr/)
 
-## Selected work
+Independent IT and operational efficiency consultant in France. Approximately fifteen years in IT, from technical roles to project management, across financial markets, marketing and human resources, followed by professional photography and hypnotherapy.
 
-| Project | Focus |
-|---|---|
-| [Hors-Circuit](https://github.com/sgab31/hors-circuit-showcase) | Discovery and cooperation across independent communities |
-| [ObsiComp](https://github.com/sgab31/obsicomp-showcase) | Local-first mobile knowledge capture |
-| [NumeriqueAutonome](https://github.com/sgab31/numerique-autonome-showcase) | Browser-only digital autonomy assessment |
-| [Digital Sovereignty](https://github.com/sgab31/digital-sovereignty) | Practical autonomy and resilience |
-| [Open Interoperability](https://github.com/sgab31/open-interoperability) | Research into exchange across independent systems |
+## Technology for individual and collective autonomy
 
-## Working principles
+| Direction | Selected work | Maturity |
+|---|---|---|
+| Cooperate and act | [Hors-Circuit](https://github.com/sgab31/hors-circuit-showcase) | Working private beta; cross-network exchange planned |
+| Explore and imagine | [Metaxy](projects/metaxy.md) | Production deployment reported December 2026 |
+| Understand and learn | [SGA Knowledge & Learning](projects/knowledge-learning.md) | Projects at different stages |
+| Choose and control | [ObsiComp](https://github.com/sgab31/obsicomp-showcase), [NumeriqueAutonome](projects/numerique-autonome.md), [Digital Sovereignty](https://github.com/sgab31/digital-sovereignty) | Prototypes and research |
+| Connect without centralizing | [Open Interoperability](https://github.com/sgab31/open-interoperability) | Research direction |
 
-Human autonomy, privacy, accessibility, portability, transparent evidence and replaceable components. These showcases distinguish implemented work from research goals. Development includes AI-assisted workflows; project claims are not independent certifications.
+## Shared principles
 
-[Professional website](https://stephan-gabrielli.fr/)
+Privacy, accessibility, portability, transparent evidence, human oversight and replaceable components. The longer-term vision is a collection of independently governed tools, not a single centralized platform. Integration between projects is a research direction, not a delivered feature.
+
+Development includes AI-assisted workflows. Public showcases document private development projects; they are not runnable releases or independent certifications unless explicitly stated.
+
