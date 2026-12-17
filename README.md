@@ -9,9 +9,9 @@ Independent IT and operational efficiency consultant in France. Approximately fi
 | Direction | Selected work | Maturity |
 |---|---|---|
 | Cooperate and act | [Hors-Circuit](https://github.com/sgab31/hors-circuit-showcase) | Working private beta; cross-network exchange planned |
-| Explore and imagine | [Metaxy](projects/metaxy.md) · [Public preview](https://metaxy.groups.id/) | Production deployment reported December 2026 |
-| Understand and learn | [SGA Knowledge & Learning](projects/knowledge-learning.md) | Projects at different stages |
-| Choose and control | [ObsiComp](https://github.com/sgab31/obsicomp-showcase), [NumeriqueAutonome](projects/numerique-autonome.md), [Digital Sovereignty](https://github.com/sgab31/digital-sovereignty), [Carnets](projects/carnets.md) · [Website preview](https://carnets.stephan-gabrielli.fr/) | Prototypes and research |
+| Explore and imagine | [Metaxy](https://github.com/sgab31/metaxy-showcase) · [Public preview](https://metaxy.groups.id/) | Production deployment reported December 2026 |
+| Understand and learn | [SGA Knowledge & Learning](https://github.com/sgab31/knowledge-learning-showcase) | Projects at different stages |
+| Choose and control | [ObsiComp](https://github.com/sgab31/obsicomp-showcase), [NumeriqueAutonome](https://github.com/sgab31/numerique-autonome-showcase), [Digital Sovereignty](https://github.com/sgab31/digital-sovereignty), [Carnets](projects/carnets.md) · [Website preview](https://carnets.stephan-gabrielli.fr/) | Prototypes and research |
 | Connect without centralizing | [Open Interoperability](https://github.com/sgab31/open-interoperability) | Research direction |
 
 ## Shared principles
