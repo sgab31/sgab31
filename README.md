@@ -20,3 +20,7 @@ Privacy, accessibility, portability, transparent evidence, human oversight and r
 
 Development includes AI-assisted workflows. Public showcases document private development projects; they are not runnable releases or independent certifications unless explicitly stated.
 
+## Documentation and research
+
+- [GitHub organization (FR)](docs/ORGANISATION-GITHUB.md)
+- [Research and design notes (FR)](docs/RECHERCHE.md)
