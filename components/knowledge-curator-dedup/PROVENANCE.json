@@ -1,0 +1,26 @@
+{
+  "source": "SGA Knowledge Curator 0.0.6, local tracked snapshot 2026-12-18",
+  "files": [
+    {
+      "path": "src/models/DuplicateGroup.ts",
+      "sha256": "f4d07466fbb5931908e4b328034b10ffa3d9625cd763b4ed9ee0fa237d839160"
+    },
+    {
+      "path": "src/models/NoteDocument.ts",
+      "sha256": "c0e60d608301b951ab0b22f330d874356cbb6dab4fbb3e475ef7e93fc18891b5"
+    },
+    {
+      "path": "src/services/analysis/ExactDuplicateAnalyzer.ts",
+      "sha256": "a7b1c60524391f43265392e3d90b80cbbffd7993c3f8f3be9a85bdc5ebc550f7"
+    },
+    {
+      "path": "src/services/notes/NoteNormalizer.ts",
+      "sha256": "8d89c3f1b45d4a5bb3712ed0c99a36009d2144e598c71cd0620464db68920986"
+    },
+    {
+      "path": "src/utils/hash.ts",
+      "sha256": "8af316ec70bdc38047bf12cb170d223ac1859077341a1f5dbdb58a91cb6f81fd"
+    }
+  ],
+  "adapted_tests": "Four isolated original Vitest cases ported to node:test; one added."
+}
