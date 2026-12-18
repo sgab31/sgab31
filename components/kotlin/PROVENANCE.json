@@ -1,0 +1,100 @@
+[
+  {
+    "repo": "02-A-plat",
+    "commit": "225b343ef30abc273652347477ef5750fd48bb78",
+    "path": "core/geometry/src/main/kotlin/fr/esteff/aplat/geometry/Leveling.kt",
+    "target": "aplat/src/main/kotlin/fr/esteff/aplat/geometry/Leveling.kt",
+    "sha256": "2c481a6cf121c63495012d993efed0f2de7d795492af7c6b96044c81cf12c441"
+  },
+  {
+    "repo": "02-A-plat",
+    "commit": "225b343ef30abc273652347477ef5750fd48bb78",
+    "path": "core/geometry/src/test/kotlin/fr/esteff/aplat/geometry/LevelingTest.kt",
+    "target": "aplat/src/test/kotlin/fr/esteff/aplat/geometry/LevelingTest.kt",
+    "sha256": "b943f0a3ace9bc39593f11a1270a4ef46c049b4ff1b5d2268403de343265bdd9"
+  },
+  {
+    "repo": "03-InTono",
+    "commit": "d2a229fc0ce247815f28fbac5221d57fb941d501",
+    "path": "app/src/main/java/fr/sgab31/intono/audio/dsp/YinPitchDetector.kt",
+    "target": "intono-dsp/src/main/kotlin/fr/sgab31/intono/audio/dsp/YinPitchDetector.kt",
+    "sha256": "278dea8a218e405a9d392e9727d6932f5a6d16e3ab01f3a2d46b70da66d35025"
+  },
+  {
+    "repo": "03-InTono",
+    "commit": "d2a229fc0ce247815f28fbac5221d57fb941d501",
+    "path": "app/src/main/java/fr/sgab31/intono/audio/dsp/PitchStabilizer.kt",
+    "target": "intono-dsp/src/main/kotlin/fr/sgab31/intono/audio/dsp/PitchStabilizer.kt",
+    "sha256": "4d35456cce7ba1a23227ad437887008cbd5ede3b4b41705d0dbee3d0e0ef6c6c"
+  },
+  {
+    "repo": "03-InTono",
+    "commit": "d2a229fc0ce247815f28fbac5221d57fb941d501",
+    "path": "app/src/main/java/fr/sgab31/intono/domain/music/MusicMath.kt",
+    "target": "intono-dsp/src/main/kotlin/fr/sgab31/intono/domain/music/MusicMath.kt",
+    "sha256": "e1f762ba25175cd788d91f19f1130b613af6f789778fa9c0d794288b0b95b6fe"
+  },
+  {
+    "repo": "03-InTono",
+    "commit": "d2a229fc0ce247815f28fbac5221d57fb941d501",
+    "path": "app/src/main/java/fr/sgab31/intono/domain/model/PitchModels.kt",
+    "target": "intono-dsp/src/main/kotlin/fr/sgab31/intono/domain/model/PitchModels.kt",
+    "sha256": "ebc77bbf37292e1438bfd2c554cd2455d32eba7ba6823370ac2db952f74daa64"
+  },
+  {
+    "repo": "03-InTono",
+    "commit": "d2a229fc0ce247815f28fbac5221d57fb941d501",
+    "path": "app/src/test/java/fr/sgab31/intono/audio/dsp/PitchStabilizerTest.kt",
+    "target": "intono-dsp/src/test/kotlin/fr/sgab31/intono/audio/dsp/PitchStabilizerTest.kt",
+    "sha256": "8493106797168c3606e948ffbc05071733bfae0871b80e2db7d09d679d374891"
+  },
+  {
+    "repo": "03-InTono",
+    "commit": "d2a229fc0ce247815f28fbac5221d57fb941d501",
+    "path": "app/src/test/java/fr/sgab31/intono/audio/dsp/YinPitchDetectorTest.kt",
+    "target": "intono-dsp/src/test/kotlin/fr/sgab31/intono/audio/dsp/YinPitchDetectorTest.kt",
+    "sha256": "ec47110482ab741529329f8508179e37945483a3491f8c654628269fcfba2965"
+  },
+  {
+    "repo": "03-InTono",
+    "commit": "d2a229fc0ce247815f28fbac5221d57fb941d501",
+    "path": "app/src/test/java/fr/sgab31/intono/domain/music/MusicMathTest.kt",
+    "target": "intono-dsp/src/test/kotlin/fr/sgab31/intono/domain/music/MusicMathTest.kt",
+    "sha256": "7ef5ee17d46ce091f34dfc453a26d5c71a816cd5f4b0764d66275d7ee946a8f8"
+  },
+  {
+    "repo": "05-Par-ici",
+    "commit": "b50fcc6e66b864e3db5d16c04d381c9739928a3f",
+    "path": "app/src/main/kotlin/com/sga/circuitvoyage/routing/LocalRouteOptimizer.kt",
+    "target": "par-ici-route/src/main/kotlin/com/sga/circuitvoyage/routing/LocalRouteOptimizer.kt",
+    "sha256": "0f32d97edab569ef01a858cd3b5c3f281e0af279fda91f2bba0b230d50ab9cd1"
+  },
+  {
+    "repo": "05-Par-ici",
+    "commit": "b50fcc6e66b864e3db5d16c04d381c9739928a3f",
+    "path": "app/src/test/kotlin/com/sga/circuitvoyage/routing/LocalRouteOptimizerTest.kt",
+    "target": "par-ici-route/src/test/kotlin/com/sga/circuitvoyage/routing/LocalRouteOptimizerTest.kt",
+    "sha256": "0eed04f036373e9e24035071722a7cb0df50392a14fca8c6dcf2bf0d53a5b1ae"
+  },
+  {
+    "repo": "06-SynFlow",
+    "commit": "2544d8d6a1c2ff532236955b52a4895a6a6d2fbd",
+    "path": "app/src/main/kotlin/com/sgab/synflow/keyboard/SwipeDirectionChangeDetector.kt",
+    "target": "synflow-gesture/src/main/kotlin/com/sgab/synflow/keyboard/SwipeDirectionChangeDetector.kt",
+    "sha256": "1cb37c6450f0011b6d6981e9c8c301085b6bc37b3936d1a189ee6b760d239273"
+  },
+  {
+    "repo": "06-SynFlow",
+    "commit": "2544d8d6a1c2ff532236955b52a4895a6a6d2fbd",
+    "path": "app/src/main/kotlin/com/sgab/synflow/input/PointerSample.kt",
+    "target": "synflow-gesture/src/main/kotlin/com/sgab/synflow/input/PointerSample.kt",
+    "sha256": "64b0740c33b34c42c7dbc40045ed3ec87d74ba5873c3daad03d0517262ef4335"
+  },
+  {
+    "repo": "06-SynFlow",
+    "commit": "2544d8d6a1c2ff532236955b52a4895a6a6d2fbd",
+    "path": "app/src/test/kotlin/com/sgab/synflow/keyboard/SwipeDirectionChangeDetectorTest.kt",
+    "target": "synflow-gesture/src/test/kotlin/com/sgab/synflow/keyboard/SwipeDirectionChangeDetectorTest.kt",
+    "sha256": "3fd66761111bd552c621628987e562e0bf12793aa81269d8f6591cdd18af9843"
+  }
+]
