@@ -1,0 +1,6 @@
+{
+  "mode": "health",
+  "analyzed": 7,
+  "readOnly": true,
+  "expectedFindings": ["metadata.list-malformed", "rename", "enum-normalization"]
+}
