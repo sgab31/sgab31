@@ -1,0 +1,26 @@
+{
+  "name": "sga-metadata-cleaner",
+  "version": "2.0.1",
+  "description": "Moteur de conformité ontologique pour les métadonnées Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs --watch",
+    "typecheck": "tsc --noEmit --skipLibCheck",
+    "test": "node scripts/run-tests.mjs",
+    "validate:config": "node scripts/validate-config.mjs",
+    "validate": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "builtin-modules": "latest",
+    "esbuild": "latest",
+    "obsidian": "latest",
+    "typescript": "6.0.3"
+  },
+  "dependencies": {
+    "@sgab31/sga-ontology-core": "file:../sgab31-sga-ontology-core-1.0.1.tgz"
+  },
+  "license": "MPL-2.0",
+  "private": true
+}
