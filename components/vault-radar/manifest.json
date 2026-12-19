@@ -1,0 +1,9 @@
+{
+  "id": "sga-vault-radar",
+  "name": "Sga Vault Radar",
+  "version": "0.1.2",
+  "minAppVersion": "1.5.0",
+  "description": "Radar d'attention pour Obsidian : repère les notes, projets et tâches qui méritent d'être revus maintenant.",
+  "author": "Stéphan Gabrielli",
+  "isDesktopOnly": false
+}
