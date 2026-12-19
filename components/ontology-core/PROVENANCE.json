@@ -1,0 +1,101 @@
+{
+  "source": "Local collected SGA Ontology Core 1.0.0, 18 December 2026",
+  "original_files": [
+    {
+      "path": "CHANGELOG.md",
+      "source_sha256": "0a794319763c2fd903dbbc97dbe4eb94d132753e3cb14ae196785464856bddf5",
+      "candidate_sha256": "4d41d1ae19a58cc8c54dc759504c6c95cde75b663121ebe86e517517b472f4da"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "afa0e81ea42d5cd6a076f946c21e0c02f65fa24628cf8b2e90b7581b9a3895ae",
+      "candidate_sha256": "72b298af98d6ec90c202352c2ac07b1513ee32615288e44ebecee13fd7b1bb83"
+    },
+    {
+      "path": "esbuild.config.mjs",
+      "source_sha256": "11730b44ea1a30a1c02ed1806ab31d6f612fdbf4eff08319e91f6f2e157acfef",
+      "candidate_sha256": "11730b44ea1a30a1c02ed1806ab31d6f612fdbf4eff08319e91f6f2e157acfef"
+    },
+    {
+      "path": "package.json",
+      "source_sha256": "3d8c5789ce640bbba9f1e513f7134c1726109cb5860b8e3955451fac22a066ef",
+      "candidate_sha256": "a4461ace5e99480d7a1aeccac7a94b8bbd7f4dbc2ed9614635c8d7db50e4eec9"
+    },
+    {
+      "path": "scripts/run-tests.mjs",
+      "source_sha256": "0f9de186afb88d74241c635d4f521170a3bd092e5c5de097758ae24534fd721d",
+      "candidate_sha256": "0f9de186afb88d74241c635d4f521170a3bd092e5c5de097758ae24534fd721d"
+    },
+    {
+      "path": "src/diagnostics.ts",
+      "source_sha256": "e580d4fbd5ae8d9d2b26389df7377f55578be8c57af1a6334b7864a974d36108",
+      "candidate_sha256": "4a086feded4a2af155cc15e8eea82d54ea7f67378d52dcafe1c08900b68d0c66"
+    },
+    {
+      "path": "src/index.ts",
+      "source_sha256": "1c46fbd6040ac0cb2c72a1bcf4ea412356c7f460ec6fb2df76763862c45fa64d",
+      "candidate_sha256": "91e25a9256b7f9d404dc77713dab57d0e1483fc8ffc9e5a8fb1ce89a941187b1"
+    },
+    {
+      "path": "src/metadata-normalizer.ts",
+      "source_sha256": "046a1c05895d36adf33c06d08ad6b9a9d15356b841c1c7ac2e852a8580a04801",
+      "candidate_sha256": "0b6248f61c7eb0a8dcc2541549c9ae75c951eaae2c93833be7ac1a08aae1d309"
+    },
+    {
+      "path": "src/path-rule-matcher.ts",
+      "source_sha256": "a209cf760322f78daa91342e0c447b83aafc56475aa76126fe4f52b31bd1155b",
+      "candidate_sha256": "be607ecf20afb73ad45e9caa97d6e99c298d70973de2fa34adf2cb0901b6805b"
+    },
+    {
+      "path": "src/rules-loader.ts",
+      "source_sha256": "fefdabad912cc70ea909d20cccb9e3c157726ae5b78d5db38966b2fe11af62e9",
+      "candidate_sha256": "e30ff9cf273f2dbb1100f7568f9e8d360817b368ce5289f605390c7f89e35feb"
+    },
+    {
+      "path": "src/schema-loader.ts",
+      "source_sha256": "59688745b87f33f99f211c0f2924f9661345241ec88ae98ea7bb1c50b8698d63",
+      "candidate_sha256": "2e3e3a272b8df4906ff56df6b5337656b59977cc6266cfefc5c950f7a93484f0"
+    },
+    {
+      "path": "src/types.ts",
+      "source_sha256": "bb2cd76350848daa5f95d303806c997f5b9be1f95fa878a6617d9d7156093cc1",
+      "candidate_sha256": "b74044fe63d68ea847c1e5be8559673817151ca7516e0c7698073f2fa4ebc2e8"
+    },
+    {
+      "path": "src/yaml-document.ts",
+      "source_sha256": "ba701673ecb704e435886c6b219ffa6bfb2950c439a832cca7992c2f9007ca11",
+      "candidate_sha256": "20924c910530a1f34094399666e564ce1f98501e225125f69ba429a450078e7e"
+    },
+    {
+      "path": "tests/metadata-normalizer.test.ts",
+      "source_sha256": "f2e9f11bef1370c521de80833eb28d185c83dae231cd4c3e3663f5f9936744f6",
+      "candidate_sha256": "5810430ea6596a32e56c7fc731952d89c1c4d611895c8077765bebaf1511859e"
+    },
+    {
+      "path": "tests/rules-coherence.test.ts",
+      "source_sha256": "fe9c0cb40fee9144228131e6bcd5f0fa41f5576ff56a6b2a61eafff53b11f4ce",
+      "candidate_sha256": "52b110919856eb5965da8213b89a139c4115984fa3028041b921a87779dfb33c"
+    },
+    {
+      "path": "tests/schema-loader.test.ts",
+      "source_sha256": "e3d5058705b4f4e2a12bffade872a3ea6738ec1234bf0397523d337751f6f0e8",
+      "candidate_sha256": "a73160a66fc19f0554ad683a434ef83570d7f0270b44c58be74dbefe52665852"
+    },
+    {
+      "path": "tests/yaml-document.test.ts",
+      "source_sha256": "30a631047ee43912d7f733dc6c76f79c12d430127f8cfbfcd10fd04e02006cf4",
+      "candidate_sha256": "352f7631763c83e926ac00730458b9318dd730791fb0d822e2dbe87312ab5404"
+    },
+    {
+      "path": "tsconfig.build.json",
+      "source_sha256": "b4b2c734d3b7a71ee5c1eb7f661faa8d0a11a0ec5a8c58bc225545ba4fa5781a",
+      "candidate_sha256": "b4b2c734d3b7a71ee5c1eb7f661faa8d0a11a0ec5a8c58bc225545ba4fa5781a"
+    },
+    {
+      "path": "tsconfig.json",
+      "source_sha256": "138e088f11ea81262d8ea2b2f4f01f6a3628ced90ae81eb1acf19948e57df2f2",
+      "candidate_sha256": "138e088f11ea81262d8ea2b2f4f01f6a3628ced90ae81eb1acf19948e57df2f2"
+    }
+  ],
+  "changes": "MPL notice on TypeScript; two normalizer fixes; docs, candidate package version, test harness; no private data."
+}
