@@ -1,0 +1,13 @@
+{
+  "name": "sga-vault-radar",
+  "version": "0.1.2",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MPL-2.0"
+}
