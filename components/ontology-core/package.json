@@ -1,0 +1,50 @@
+{
+  "name": "@sgab31/sga-ontology-core",
+  "version": "1.0.1",
+  "description": "Cœur ontologique déterministe partagé par les outils SGA",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node esbuild.config.mjs && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/run-tests.mjs",
+    "validate": "npm run typecheck && npm test && npm run build",
+    "prepare": "npm run build",
+    "test:isolated": "node --import ./scripts/register-isolated.mjs --test test-isolated/core.test.mjs"
+  },
+  "keywords": [
+    "ontology",
+    "metadata",
+    "yaml",
+    "obsidian"
+  ],
+  "author": "SGA",
+  "license": "MPL-2.0",
+  "private": true,
+  "dependencies": {
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.1",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
