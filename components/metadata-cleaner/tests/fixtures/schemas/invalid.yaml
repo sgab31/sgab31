@@ -1,0 +1,9 @@
+required: [type, fantome]
+optional: []
+order: [type, absente]
+types: { type: string, tags: string }
+formats: {}
+renames: { old: absente }
+enums: { type: projet }
+defaults: {}
+lists: [tags]

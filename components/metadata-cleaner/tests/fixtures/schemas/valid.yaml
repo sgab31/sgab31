@@ -1,0 +1,22 @@
+required: [création, modification, type]
+optional: [titre, sous_type, domaine, statut, aliases, tags, related, up, urls, cssclasses]
+order: [création, modification, titre, type, sous_type, domaine, statut, aliases, tags, related, up, urls, cssclasses]
+types:
+  création: datetime
+  modification: datetime
+  titre: string
+  type: string
+  sous_type: string
+  domaine: string
+  statut: string
+  aliases: list
+  tags: list
+  related: list
+  up: list
+  urls: list
+  cssclasses: list
+formats: { création: DD/MM/YY HH:mm, modification: DD/MM/YY HH:mm }
+renames: { subtype: sous_type, sous-type: sous_type }
+enums: { type: [projet, idee, connaissance, creation, personne, organisation, interaction, reunion, ressource, procedure, journal, tache, deal, area], statut: [exploration, actif, en_cours, termine, archive] }
+defaults: {}
+lists: [aliases, tags, related, up, urls, cssclasses]

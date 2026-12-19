@@ -1,0 +1,10 @@
+{
+  "id": "sga-metadata-cleaner",
+  "name": "Sga Metadata Cleaner",
+  "version": "2.0.1",
+  "minAppVersion": "1.5.0",
+  "description": "Audit, prévisualisation et conformité des métadonnées pilotés par le schéma du vault.",
+  "author": "SGA",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
