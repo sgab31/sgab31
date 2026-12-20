@@ -24,3 +24,7 @@ Development includes AI-assisted workflows. Public showcases document private de
 
 - [GitHub organization (FR)](docs/ORGANISATION-GITHUB.md)
 - [Research and design notes (FR)](docs/RECHERCHE.md)
+
+## Support and contribute
+
+If you find my open-source work, research or independent creative projects useful, you can [explore ways to contribute](https://stephan-gabrielli.fr/contribuer/). Feedback and contributions are welcome too.
