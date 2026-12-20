@@ -24,3 +24,7 @@ Le développement fait appel à l'assistance par IA. Les vitrines publiques docu
 
 - [Organisation GitHub](docs/ORGANISATION-GITHUB.md)
 - [Notes de recherche et de conception](docs/RECHERCHE.md)
+
+## Soutenir et contribuer
+
+Mes projets libres, mes recherches et mes créations indépendantes vous sont utiles ? [Découvrez comment contribuer](https://stephan-gabrielli.fr/contribuer/). Vos retours et contributions sont également les bienvenus.
